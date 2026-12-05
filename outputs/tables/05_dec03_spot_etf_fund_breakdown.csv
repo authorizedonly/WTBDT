@@ -1,0 +1,13 @@
+ticker,fund_name,net_flow_usd_m,est_btc_delta,aum_usd_m,volume_usd_m
+IBIT,BlackRock iShares Bitcoin Trust,-420.4,-8057,37590.0,8560.0
+FBTC,Fidelity Wise Origin Bitcoin Fund,-203.6,-3901,8640.0,1180.0
+GBTC,Grayscale Bitcoin Trust,-59.4,-1139,6300.0,490.0
+BITB,Bitwise Bitcoin ETF,-17.8,-342,1790.0,215.0
+BTC,Grayscale Bitcoin Mini Trust,-11.1,-213,3150.0,185.0
+ARKB,ARK 21Shares Bitcoin ETF,-4.8,-91,1380.0,135.0
+EZBC,Franklin Bitcoin ETF,-3.0,-58,275.6,32.0
+BTCO,Invesco Galaxy Bitcoin ETF,0.0,0,410.0,14.0
+HODL,VanEck Bitcoin ETF,0.0,0,685.0,18.0
+BRRR,CoinShares Valkyrie Bitcoin Fund,0.0,0,340.0,6.0
+BTCW,WisdomTree Bitcoin Fund,0.0,0,195.0,4.0
+MSBT,Morgan Stanley Bitcoin Trust,4.5,86,425.0,11.0

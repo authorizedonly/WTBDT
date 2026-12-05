@@ -1,0 +1,6 @@
+venue,venue_type,liq_24h_usd_m,market_share_pct,forensic_note
+Binance,CEX Perpetual & Futures,1481.9,39.1,"Handled largest share + $52.40M single BTCUSDT print at $43,162.69"
+Hyperliquid,On-Chain Perp DEX,985.4,26.0,High-leverage retail & whale perps; $737M on Dec 3 + ~$948M–$985M on Dec 4
+Bybit,CEX Perpetual & Inverse,523.0,13.8,Heavy linear USDT and inverse USD liquidations
+OKX,CEX Perpetual & Swap,447.2,11.8,Public forced-order API logged $83.6M on BTC-USDT-SWAP alone in 20:00–23:20 UTC
+Bitget / Deribit / Others,Mixed Derivatives Venues,352.5,9.3,Includes $11.51M Bitget whip-saw short and Deribit delta-hedge margin closures
