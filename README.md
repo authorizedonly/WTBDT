@@ -1,4 +1,4 @@
-# Bitcoin Market Crash — Forensic Investigation
+# Why The Btc Down Today? — Forensic Investigation
 
 **Quantitative Market Research**  
 Evidence cutoff: **05 December 2026, 04:00 UTC / 11:00 WIB**
