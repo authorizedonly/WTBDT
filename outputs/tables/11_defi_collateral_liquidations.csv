@@ -1,0 +1,4 @@
+protocol,collateral_type,liquidated_usd_m,wallets_affected,mechanism_note
+Morpho (Base Network),cbBTC Collateralized Loans,101.0,3187,"88% Coinbase Smart Wallets, mostly <$500 retail collateralized loans seized automatically"
+Aave / Compound / Other DeFi,WBTC / cbBTC / tBTC Markets,149.0,4120,Automated on-chain liquidator bots sold seized BTC wrappers into DEX/CEX pools
+Ledn (CeFi BTC Lending),Institutional/Retail BTC Loans,12.0,180,Partial-liquidation feature substantially cushioned full-loan seizures per CEO disclosure

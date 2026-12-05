@@ -1,0 +1,8 @@
+expiry,dte_days,atm_iv_dec04_pct,atm_iv_24h_prior_pct,put_skew_25d_dec04_pct,put_skew_25d_24h_prior_pct,market_interpretation
+4DEC26 (1D Expiry),1,106.24,73.05,77.32,15.43,Extreme front-end panic; settled 08:00 UTC Dec 4
+5DEC26 (2D Expiry),2,96.8,62.1,37.41,11.8,Weekend gap protection heavily bid
+6DEC26 (3D Expiry),3,91.4,58.4,27.63,15.11,Inverted front-end term structure
+11DEC26 (1W Expiry),7,88.5,53.2,23.04,11.19,Covers Dec 9 FOMC rate hike decision
+18DEC26 (2W Expiry),14,82.1,51.0,28.8,14.58,Post-FOMC downside hedging
+25DEC26 (Year-End),21,76.2,54.88,24.67,13.03,Largest OI expiry ($10.4B+ notional; Max Pain $66k)
+29JAN27 (1M+),56,71.4,50.2,20.62,12.34,Covers Bitcoin Core Jan 2027 PQC draft BIP target

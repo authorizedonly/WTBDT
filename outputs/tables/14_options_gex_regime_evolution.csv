@@ -1,0 +1,7 @@
+stage,btc_spot_usd,net_gex_m_per_1pct,gamma_flip_usd,dvol_30d,put_skew_25d_1m_pct,put_call_oi_ratio,provider_and_note
+"1. Pre-News Vulnerability (Nov 14, 2026)",67191,-24.5,73000,48.2,8.9,0.78,Greeks.Live (CoinDesk): Negative GEX spanned $58k–$72k 18 days BEFORE Dec 2 NSA news.
+"2. Pre-Expiry Reset (Nov 27, 2026 08:00 UTC)",60206,-28.0,70500,55.5,11.0,0.94,"Deribit $6.8B (112,323 BTC) Nov expiry settled with 70% of puts ITM; hedging rolled down to $55k/$50k."
+"3. Calm Before Storm (Dec 1–2, 2026)",60178,-18.8,67800,45.6,6.2,0.68,Deribit DVOL compressed to 45.6 after Anthropic short-squeeze; options cheap right before NSA/Prince shock.
+4. Wave 1 Breakdown & $50K Wall Test (Dec 4 Morning),50300,-45.8,63800,91.2,24.7,0.89,"Deribit strike-by-strike BS GEX = -$45.8M/1%; $52k breached (-$5.0M), pressing live on $50k put wall (-$16.6M)."
+5. Wave 2 Terminal Flush (Dec 4 23:05 UTC),42000,-52.6,62400,95.6,29.3,0.96,DVOL hits 95.6 & 1M 25d put skew hits 29.3% (both highest since Nov 2022 FTX collapse); $45k (-$8.4M) & $42k swept.
+6. Post-Flush Early Stabilization Test (Dec 5 Morning),43850,-41.2,62100,90.8,27.8,0.92,Board remains short-gamma across $40k–$55k; DVOL >90 keeps bidirectional hedging amplification active.

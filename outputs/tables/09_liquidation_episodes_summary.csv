@@ -1,0 +1,5 @@
+episode,window_end_utc,total_crypto_liq_m,long_liq_m,short_liq_m,long_share_pct,btc_total_liq_m,btc_long_liq_m,traders_liquidated,largest_single_order,source
+Pre-Crash Baseline (Nov 27 Flush),2026-11-28 09:19 UTC,411.69,331.74,79.95,80.58,147.58,128.15,99214,BTCUSDT Long (~$8.4M),CoinGlass (Verified)
+Anthropic Relief Short Squeeze (Dec 1),2026-12-01 23:59 UTC,376.0,130.0,246.0,34.57,129.0,44.0,117000,BTC Perp Short (~$9.2M),CoinGlass / Blockonomi (Verified)
+Wave 1: Post-NSA/Prince Breakdown (Dec 3–4),2026-12-04 06:00 UTC,2810.0,2190.0,620.0,77.94,1640.0,1310.0,329025,"$42.11M BTC-USD Long on Hyperliquid (also $54,121 major print)",CoinGlass / Bitquery ($737M Hyperliquid; $250M DeFi loans)
+Wave 2: Late-Friday $42K Terminal Cascade (Dec 4–5),2026-12-05 01:00 UTC,3790.0,3263.98,526.02,86.12,2180.0,1853.0,519793,"$52.40M BTCUSDT Long on Binance at $43,162.69 (23:07 UTC)",CoinGlass / liquidation.lol (Verified; $2.59B in 4h)

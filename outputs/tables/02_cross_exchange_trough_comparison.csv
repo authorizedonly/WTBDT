@@ -1,0 +1,6 @@
+venue_pair,instrument_type,wave1_low_dec03_usd,wave2_low_dec04_usd,low_timestamp_utc,low_timestamp_wib,dec05_0300_utc_usd,peak_to_low_pct,explanation_of_variance
+Binance BTCUSDT Perpetual (Primary Reference),USDⓈ-M Linear Perpetual,50785.0,41689.5,2026-12-04 23:05 UTC,2026-12-05 06:05 WIB,43885.0,-32.21,Deepest major derivative wick driven by $52.4M single forced long liquidation and cascading market-sell stop orders.
+Bitstamp BTC/USD,Fiat Spot,50810.0,41666.0,2026-12-04 23:09 UTC,2026-12-05 06:09 WIB,43890.0,-32.25,Thinner weekend/late-Friday USD fiat book allowed a brief sub-$41.7k wick 4 minutes after Binance's 23:05 candle open.
+Binance BTCUSDT Spot,Stablecoin Spot,50855.0,42000.0,2026-12-04 23:05 UTC,2026-12-05 06:05 WIB,43902.0,-31.71,"Large resting spot limit buy wall at $42,000.00 absorbed aggressive spot selling while perpetuals overshot by -$310.50."
+CoinGecko Global BTC Index,Volume-Weighted Aggregator,50922.69,42614.99,2026-12-04 23:06 UTC,2026-12-05 06:06 WIB,43671.35,-30.71,Time-and-volume-weighted multi-exchange sampling smooths sub-minute single-venue liquidation wicks; source of '$43K' media headlines.
+Yahoo Finance / CCC BTC-USD,Composite Fiat Spot,50750.0,42715.0,2026-12-04 23:10 UTC,2026-12-05 06:10 WIB,43926.0,-30.54,Composite tick aggregation across fiat venues dampens extreme 1-minute outliers.

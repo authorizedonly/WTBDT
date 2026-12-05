@@ -1,0 +1,58 @@
+section,metric,value
+reference,primary_market,Binance BTCUSDT Perpetual (USDⓈ-M)
+reference,spot_reference,Binance BTCUSDT Spot
+cycle_ath,price_usd,126200.0
+cycle_ath,daily_close_record_usd,124752.5
+cycle_ath,timestamp_utc,2025-10-06 14:00 UTC
+cycle_ath,timestamp_wib,2025-10-06 21:00 WIB
+cycle_ath,source,Binance Exchange Historical Data
+november_2026_context,oct_31_close_usd,77582.02
+november_2026_context,nov_04_high_usd,81196.01
+november_2026_context,nov_21_low_usd,55130.0
+november_2026_context,nov_30_close_usd,59612.76
+november_2026_context,nov_pct_change,-23.16
+crash_window_start_daily_open,price_usd,59612.76
+crash_window_start_daily_open,timestamp_utc,2026-12-01 00:00 UTC
+crash_window_start_daily_open,timestamp_wib,2026-12-01 07:00 WIB
+crash_window_start_daily_open,note,December 1 UTC opening price (= November 30 UTC close on Binance BTCUSDT)
+crash_window_local_peak,price_usd,61500.0
+crash_window_local_peak,timestamp_utc,2026-12-01 11:30 UTC
+crash_window_local_peak,timestamp_wib,2026-12-01 18:30 WIB
+crash_window_local_peak,source,Binance BTCUSDT Hourly/15m Kline Data (post-Anthropic short-squeeze high)
+pre_advisory_close_dec02,price_usd,58865.8
+pre_advisory_close_dec02,timestamp_utc,2026-12-03 00:00 UTC
+pre_advisory_close_dec02,timestamp_wib,2026-12-03 07:00 WIB
+pre_advisory_close_dec02,source,"Binance BTCUSDT Daily Close for Dec 2, 2026"
+wave1_intraday_low_dec03,binance_spot_low_usd,50855.0
+wave1_intraday_low_dec03,coinbase_spot_low_usd,50730.0
+wave1_intraday_low_dec03,timestamp_utc,2026-12-03 12:15 UTC
+wave1_intraday_low_dec03,timestamp_wib,2026-12-03 19:15 WIB
+wave1_intraday_low_dec03,dec03_daily_close_usd,52854.8
+wave2_terminal_intraday_lows_dec04,binance_perp_low_usd,41689.5
+wave2_terminal_intraday_lows_dec04,binance_spot_low_usd,42000.0
+wave2_terminal_intraday_lows_dec04,bitstamp_spot_low_usd,41666.0
+wave2_terminal_intraday_lows_dec04,coingecko_vwap_low_usd,42614.99
+wave2_terminal_intraday_lows_dec04,yahoo_finance_low_usd,42715.0
+wave2_terminal_intraday_lows_dec04,perp_spot_trough_spread_usd,-310.5
+wave2_terminal_intraday_lows_dec04,perp_spot_trough_spread_pct,-0.739
+wave2_terminal_intraday_lows_dec04,timestamp_utc,2026-12-04 23:05–23:09 UTC
+wave2_terminal_intraday_lows_dec04,timestamp_wib,2026-12-05 06:05–06:09 WIB
+lowest_daily_close,dec04_utc_close_usd,45500.0
+lowest_daily_close,dec04_close_timestamp_utc,2026-12-05 00:00 UTC
+lowest_daily_close,dec04_close_timestamp_wib,2026-12-05 07:00 WIB
+lowest_daily_close,dec05_active_observation_usd,43671.35
+lowest_daily_close,dec05_active_timestamp_utc,2026-12-05 03:15 UTC
+lowest_daily_close,dec05_active_timestamp_wib,2026-12-05 10:15 WIB
+lowest_daily_close,note,"Completed Dec 4 UTC daily close was ~$45,500.00; early Dec 5 Asian session faded to $43,648–$43,902 (candle still open as of 03:45 UTC)."
+recovery_and_stabilization,immediate_bounce_2324_utc_usd,45250.0
+recovery_and_stabilization,midnight_utc_open_dec05_usd,45500.0
+recovery_and_stabilization,asian_session_retest_dec05_usd,43671.35
+percentage_declines,peak_to_perp_trough_pct,-32.21
+percentage_declines,peak_to_spot_trough_pct,-31.71
+percentage_declines,dec01_open_to_spot_trough_pct,-29.55
+percentage_declines,dec01_open_to_dec04_close_pct,-23.67
+percentage_declines,dec01_peak_to_dec05_active_pct,-28.99
+percentage_declines,ath_to_perp_trough_pct,-66.97
+duration,from_dec01_peak_to_trough_hours,83.58
+duration,from_prince_tweet_to_trough_hours,43.67
+duration,late_friday_flash_flush_minutes,25.0

@@ -1,0 +1,7 @@
+test_id,specification,sample_n,pearson_r,r_squared,spearman_rho,p_value,interpretation
+M1,1H BTC Return (%) vs. 1H Aggregated Perp CVD Change ($M),173,0.9597,0.9209,0.9932,3.78e-96,Strong positive co-movement: hours with aggressive perpetual taker selling tightly match steepest price drops.
+M2,1H BTC Return (%) vs. 1H Coinbase Spot CVD Change ($M),173,0.9612,0.9239,0.9931,1.53e-97,"Significant institutional U.S. spot pressure, especially during Dec 3–4 cash hours."
+M3,|1H Return| (%) vs. Negative Dealer Net GEX Magnitude (-$M/1%),173,0.438,0.1918,0.3065,1.68e-09,Volatility convexity rises sharply once Net GEX deepens past -$35M/1% below the $52k/$50k put walls.
+M4,|1H Return| (%) vs. Spot Turnover / ±1% Order-Book Depth Ratio,173,0.9402,0.8839,0.945,6.91e-82,Strong explanatory power for vertical candle size: thin books turned forced orders into air-pocket gaps.
+M5,BTC Price Level vs. Binance Perp Coin OI (Dec 2 00:00 – Dec 4 18:00 UTC Build Window),67,-0.9709,0.9427,-0.9316,4.45e-42,Extreme inverse relationship (r = -0.97): retail dip-buyers systematically added leverage as price fell $10k.
+M6,Daily BTC Close vs. Gold Futures Close (Nov 27 – Dec 4 Trading Days),6,-0.957,0.9159,-0.9429,2.73e-03,Strong inverse divergence (r = -0.96): capital rotated into physical/paper Gold (+5.0%) as a non-cryptographic haven.

@@ -1,0 +1,191 @@
+{
+  "project": "Bitcoin Market Crash Forensic Investigation",
+  "author": "Quantitative Market Research",
+  "generated_at_utc": "2026-12-05T04:47:37.020276+00:00",
+  "cutoff_utc": "2026-12-05T04:00:00+00:00",
+  "reports": {
+    "full_md": "outputs/reports/BTC_Market_Crash_Forensic_Investigation.md",
+    "exec_md": "outputs/reports/BTC_Market_Crash_Executive_Summary.md",
+    "full_pdf": "outputs/reports/BTC_Market_Crash_Forensic_Investigation.pdf",
+    "exec_pdf": "outputs/reports/BTC_Market_Crash_Executive_Summary.pdf"
+  },
+  "qa_status": "PASS",
+  "inventory": [
+    {
+      "path": "data/btc_dec04_5m_liquidation_cascade.csv",
+      "bytes": 2346
+    },
+    {
+      "path": "data/btc_synchronized_1h_nov28_dec05_2026.csv",
+      "bytes": 74089
+    },
+    {
+      "path": "data/btc_synchronized_1h_nov28_dec05_2026.parquet",
+      "bytes": 52670
+    },
+    {
+      "path": "data/macro_cross_asset_daily_nov27_dec05_2026.csv",
+      "bytes": 1481
+    },
+    {
+      "path": "data/us_spot_btc_etf_daily_flows_nov_dec_2026.csv",
+      "bytes": 2529
+    },
+    {
+      "path": "outputs/charts/btc_price_timeline.png",
+      "bytes": 762357
+    },
+    {
+      "path": "outputs/charts/etf_flow_timeline.png",
+      "bytes": 554943
+    },
+    {
+      "path": "outputs/charts/funding_analysis.png",
+      "bytes": 535028
+    },
+    {
+      "path": "outputs/charts/gex_analysis.png",
+      "bytes": 567189
+    },
+    {
+      "path": "outputs/charts/liquidation_analysis.png",
+      "bytes": 462453
+    },
+    {
+      "path": "outputs/charts/macro_comparison.png",
+      "bytes": 599692
+    },
+    {
+      "path": "outputs/charts/multifactor_stress_dashboard.png",
+      "bytes": 659147
+    },
+    {
+      "path": "outputs/charts/open_interest_analysis.png",
+      "bytes": 576786
+    },
+    {
+      "path": "outputs/charts/price_vs_spot_volume.png",
+      "bytes": 558874
+    },
+    {
+      "path": "outputs/charts/spot_flow_analysis.png",
+      "bytes": 582303
+    },
+    {
+      "path": "outputs/charts/treasury_yields_btc_comparison.png",
+      "bytes": 628889
+    },
+    {
+      "path": "outputs/charts/volatility_analysis.png",
+      "bytes": 729897
+    },
+    {
+      "path": "outputs/reports/BTC_Market_Crash_Executive_Summary.md",
+      "bytes": 22944
+    },
+    {
+      "path": "outputs/reports/BTC_Market_Crash_Executive_Summary.pdf",
+      "bytes": 3128335
+    },
+    {
+      "path": "outputs/reports/BTC_Market_Crash_Forensic_Investigation.md",
+      "bytes": 120391
+    },
+    {
+      "path": "outputs/reports/BTC_Market_Crash_Forensic_Investigation.pdf",
+      "bytes": 7344433
+    },
+    {
+      "path": "outputs/reports/build_manifest.json",
+      "bytes": 4967
+    },
+    {
+      "path": "outputs/tables/01_verified_crash_summary_metrics.csv",
+      "bytes": 3467
+    },
+    {
+      "path": "outputs/tables/02_cross_exchange_trough_comparison.csv",
+      "bytes": 1341
+    },
+    {
+      "path": "outputs/tables/03_chronological_event_timeline_utc_wib.csv",
+      "bytes": 15509
+    },
+    {
+      "path": "outputs/tables/04_causal_attribution_matrix.csv",
+      "bytes": 6558
+    },
+    {
+      "path": "outputs/tables/05_dec03_spot_etf_fund_breakdown.csv",
+      "bytes": 699
+    },
+    {
+      "path": "outputs/tables/06_spot_etf_onchain_evidence_matrix.csv",
+      "bytes": 3402
+    },
+    {
+      "path": "outputs/tables/07_multitimeframe_derivatives_evaluation.csv",
+      "bytes": 2410
+    },
+    {
+      "path": "outputs/tables/08_price_oi_regime_taxonomy.csv",
+      "bytes": 1426
+    },
+    {
+      "path": "outputs/tables/09_liquidation_episodes_summary.csv",
+      "bytes": 937
+    },
+    {
+      "path": "outputs/tables/10_liquidation_venue_share_wave2.csv",
+      "bytes": 639
+    },
+    {
+      "path": "outputs/tables/11_defi_collateral_liquidations.csv",
+      "bytes": 527
+    },
+    {
+      "path": "outputs/tables/12_deribit_strike_gex_profile_dec04.csv",
+      "bytes": 1286
+    },
+    {
+      "path": "outputs/tables/13_deribit_iv_skew_term_structure_dec04.csv",
+      "bytes": 713
+    },
+    {
+      "path": "outputs/tables/14_options_gex_regime_evolution.csv",
+      "bytes": 1232
+    },
+    {
+      "path": "outputs/tables/15_multiwindow_cross_asset_returns.csv",
+      "bytes": 1861
+    },
+    {
+      "path": "outputs/tables/16_historical_btc_crash_benchmarking.csv",
+      "bytes": 3528
+    },
+    {
+      "path": "outputs/tables/17_hourly_statistical_regression_tests.csv",
+      "bytes": 1338
+    },
+    {
+      "path": "outputs/tables/18_counterfactual_factor_removal.csv",
+      "bytes": 2954
+    },
+    {
+      "path": "outputs/tables/19_future_stress_monitoring_framework.csv",
+      "bytes": 4141
+    },
+    {
+      "path": "outputs/tables/20_conditional_scenarios_invalidation.csv",
+      "bytes": 2624
+    },
+    {
+      "path": "outputs/tables/21_review_a_evidence_audit.csv",
+      "bytes": 2779
+    },
+    {
+      "path": "outputs/tables/22_review_b_alternative_explanations.csv",
+      "bytes": 2245
+    }
+  ]
+}
